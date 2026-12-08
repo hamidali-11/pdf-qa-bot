@@ -49,13 +49,13 @@ streamlit run app.py
 ## Screenshots
 
 ### Answer with sources
-![Answer with sources](screenshots/screenshot1.png)
+![Answer with sources](screenshots/screenshot1.jpeg.jpeg)
 
 ### Follow-up question using chat history
-![Chat history](screenshots/screenshot2.png)
+![Chat history](screenshots/screenshot2.jpeg.jpeg)
 
 ### Question not in the document
-![Not found](screenshots/screenshot3.png)
+![Not found](screenshots/screenshot3.jpeg.jpeg)
 
 ## Limitations and Future Work
 - Scanned PDFs need OCR (e.g. pytesseract); not supported yet.
